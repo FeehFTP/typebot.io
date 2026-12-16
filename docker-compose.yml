@@ -10,6 +10,10 @@ x-typebot-common: &typebot-common
   env_file: .env
   environment:
     REDIS_URL: redis://typebot-redis:6379
+    DATABASE_URL: ${DATABASE_URL}
+    ENCRYPTION_SECRET: ${ENCRYPTION_SECRET}
+    NEXTAUTH_URL: ${NEXTAUTH_URL}
+    NEXT_PUBLIC_VIEWER_URL: ${NEXT_PUBLIC_VIEWER_URL}
 
 services:
   typebot-db:
