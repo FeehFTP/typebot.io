@@ -79,7 +79,7 @@ services:
       - typebot-network
 
   minio-init:
-    image: minio/mc:latest
+    image: ghcr.io/coollabsio/mx:latest
     restart: "on-failure"
     depends_on:
       - minio
